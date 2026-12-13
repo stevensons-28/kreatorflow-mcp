@@ -1,5 +1,7 @@
 # KreatorFlow MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stevensons-28-kreatorflow-mcp-ffb6cf20/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stevensons-28-kreatorflow-mcp-ffb6cf20)
+
 Make Seedance videos, Seedream images, lip sync and voiceovers from Claude, ChatGPT, Cursor or VS Code. 33 tools, OAuth sign-in.
 
 KreatorFlow connects your AI assistant to a full AI media studio. Ask for a video and it generates it with ByteDance's Seedance 2.5 or 2.0, makes images with Seedream 5.5, turns a photo and a voice track into a talking or singing video with OmniHuman lip sync, and runs Kitsune motion transfer, object swap and face swap on existing clips. It also reads text aloud, clones voices, makes music and sound effects, transcribes and translates speech, keeps saved characters consistent across a series, and plans scenes in Stage, the free 3D shot planner. It also talks to Kiryu, KreatorFlow's AI director, and uses templates.
